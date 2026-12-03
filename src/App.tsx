@@ -23,5 +23,4 @@ export default function App() {
     </div>
   )
 }
-// remove footer
-// add container
+// fill the gap
