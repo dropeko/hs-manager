@@ -24,5 +24,4 @@ export default function App() {
   )
 }
 // fill the gap
-// move
-// remove
+// add footer 
